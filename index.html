@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SmartShop – Online Store</title>
+<script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-100 text-gray-800">
+<!-- Navbar -->
+<nav class="bg-blue-600 text-white px-6 py-3 flex justify-between items-center sticky top-0 z-10">
+<h1 class="text-2xl font-bold">SmartShop</h1>
+<ul class="flex gap-6">
+<li><a href="#home" class="hover:underline">Home</a></li>
+<li><a href="#products" class="hover:underline">Products</a></li>
+<li><a href="#reviews" class="hover:underline">Reviews</a></li>
+<li><a href="#contact" class="hover:underline">Contact</a></li>
+</ul>
+</nav>
+
+<!-- Banner -->
+<section id="home" class="relative w-full h-64 overflow-hidden">
+<img id="banner" src="https://picsum.photos/1000/300?random=1" class="w-full h-64 object-cover transition-all duration-700">
+<button onclick="prevSlide()" class="absolute left-2 top-1/2 bg-white text-black px-3 py-1 rounded">◀</button>
+<button onclick="nextSlide()" class="absolute right-2 top-1/2 bg-white text-black px-3 py-1 rounded">▶</button>
+</section>
+
+<!-- Balance + Cart Info -->
+<section class="p-6 bg-white flex justify-between items-center">
+<div>
+<h2 class="text-xl font-bold">Balance: <span id="balance">1000</span> BDT</h2>
+<button onclick="addMoney()" class="bg-green-500 text-white px-4 py-2 mt-2 rounded">Add 1000</button>
+</div>
+<div class="text-right">
+<h2 class="text-xl font-bold">Cart Total: <span id="total">0</span> BDT</h2>
+<p id="coupon-msg" class="text-sm text-gray-500"></p>
+<input type="text" id="coupon" placeholder="Enter coupon" class="border p-1 rounded">
+<button onclick="applyCoupon()" class="bg-yellow-500 text-white px-3 py-1 rounded">Apply</button>
+</div>
+</section>
+
+<!-- Product Section -->
+<section id="products" class="p-6 grid sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4"></section>
+
+<!-- Reviews -->
+<section id="reviews" class="p-6 bg-gray-50">
+<h2 class="text-2xl font-bold mb-4">Customer Reviews</h2>
+<div id="review-carousel" class="overflow-hidden relative">
+<div id="review-container" class="flex transition-all duration-700"></div>
+<button onclick="prevReview()" class="absolute left-2 top-1/2 bg-gray-300 px-2 py-1 rounded">◀</button>
+<button onclick="nextReview()" class="absolute right-2 top-1/2 bg-gray-300 px-2 py-1 rounded">▶</button>
+</div>
+</section>
+
+<!-- Footer -->
+<footer class="bg-blue-600 text-white text-center py-4">
+<p>© 2025 SmartShop | All rights reserved.</p>
+<button onclick="scrollToTop()" class="bg-white text-blue-600 px-3 py-1 rounded mt-2">Back to Top</button>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
